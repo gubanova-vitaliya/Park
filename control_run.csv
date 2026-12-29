@@ -1,0 +1,2 @@
+trains,seats,hold_min,demand,seed,groups,persons,exited,finish_min,peak_wait_mean,peak_wait_p95,queue_max,attempts,abandoned,abandon_group_share,walk_leg_share,load_share,boarded_persons,S1_max,S2_max,S3_max,S4_max,S5_max
+4,40,0.0,1.0,1001,849,2582,2582,929.9166666666694,1.3558886741206084,3.3088506976620238,22,825,3,0.0036363636363636364,0.774423710208562,0.10981203848735738,2504,20,15,11,22,15
